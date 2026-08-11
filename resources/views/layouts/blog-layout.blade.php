@@ -8,8 +8,8 @@
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
     @vite (['resources/css/app.css', 'resources/js/app.js'])
 </head>
-<body>
-    @include('layouts.blog-navigation')
+<body class="flex min-h-screen flex-col">    
+@include('layouts.blog-navigation')
     {{-- <p>Sum: {{ $sum }}</p> --}}
     @session('status')
         <div class="status bg-green-600 p-4 text-xl text-green-50 dark:bg-green-400 dark:text-green-900">
